@@ -1,0 +1,13 @@
+# The custom fork's `local_vllm` branch is an OpenAI-compatible localhost adapter.
+# It also works with Ollama's /v1 endpoint; no commercial API access is used.
+local_vllm: true
+llm:
+  api_base: http://127.0.0.1:8000/v1
+  models:
+    - name: qwen2.5:7b-instruct
+      weight: 1.0
+  temperature: 0.7
+  max_tokens: 1024
+  timeout: 180
+  retries: 0
+  retry_delay: 1

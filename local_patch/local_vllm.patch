@@ -1,0 +1,41 @@
+--- a/evolve_harness/llm/config.py
++++ b/evolve_harness/llm/config.py
+@@ -25,6 +25,24 @@
+         raise ValueError("Invalid LLM configuration YAML") from None
+     if not isinstance(data, dict) or not isinstance(data.get("llm"), dict):
+         raise ValueError("Configuration requires an llm mapping")
++    if data.get("local_vllm") is True:
++        # Deliberately accept only an exact loopback URL and a dummy key.
++        # Never use a remote endpoint for student experiments.
++        loopback = "http://127.0.0.1:8000/v1"
++        raw = data["llm"]
++        if raw.get("api_base", "").rstrip("/") != loopback:
++            raise ValueError("local_vllm must point to localhost:8000 only")
++        if "api_key" in raw or any("api_key" in x for x in raw.get("models", [])):
++            raise ValueError("local_vllm must not contain credentials")
++        config = Config.from_dict(data)
++        config.llm.api_key = "EMPTY"
++        for model in [*config.llm.models, *config.llm.evaluator_models]:
++            if (model.api_base or "").rstrip("/") != loopback:
++                raise ValueError("All local_vllm models must use localhost:8000")
++            model.api_key = "EMPTY"
++            model.provider = "openai"  # Use upstream OpenAI-compatible client.
++        config.llm.update_model_params({"system_message": config.prompt.system_message})
++        return config
+     if data["llm"].get("provider") == "pi_codex":
+         from evolve_harness.llm.codex import load_codex_config
+         return load_codex_config(data, usage_directory=usage_directory, session_id=session_id)
+@@ -89,6 +107,13 @@
+ 
+ def describe_llm_config(config):
+     """Content-free route metadata for manifests, including offline client stand-ins."""
++    if (config.llm.api_base or "").rstrip("/") == "http://127.0.0.1:8000/v1":
++        return {
++            "llm_api_kind": "local_vllm",
++            "llm_api_base": "http://127.0.0.1:8000/v1",
++            "llm_provider": {"service": "local_vllm", "authentication": "dummy"},
++            "llm_non_zdr_acknowledged": None,
++        }
+     if config.llm.provider == "pi_codex":
+         return {
+             "llm_api_kind": "pi_codex", "llm_api_base": config.llm.api_base,

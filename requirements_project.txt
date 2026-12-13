@@ -1,0 +1,5 @@
+# Install the bundled fork first (`pip install -e .`).
+# These are the additional project dependencies.
+datasets>=3.0
+huggingface_hub>=0.24
+# vLLM should be installed separately in a compatible GPU/PyTorch environment.

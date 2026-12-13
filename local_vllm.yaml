@@ -1,0 +1,12 @@
+# Requires the companion local_vllm.patch applied to this custom fork.
+local_vllm: true
+llm:
+  api_base: http://127.0.0.1:8000/v1
+  models:
+    - name: Qwen/Qwen2.5-7B-Instruct
+      weight: 1.0
+  temperature: 0.7
+  max_tokens: 1024
+  timeout: 180
+  retries: 0
+  retry_delay: 1
