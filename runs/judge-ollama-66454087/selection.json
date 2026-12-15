@@ -1,0 +1,28 @@
+{
+  "kind": "candidate",
+  "code_sha256": "7fecccdcd87d2770968ecaa178943d8eebc41bcc8ce7efc5ff5d3179760795f9",
+  "combined_score": 0.64,
+  "reference_label": "baseline_judge",
+  "candidates": [
+    {
+      "code_sha256": "7fecccdcd87d2770968ecaa178943d8eebc41bcc8ce7efc5ff5d3179760795f9",
+      "combined_score": 0.64,
+      "prompt_length": 322.0,
+      "valid": true,
+      "evaluation": "4918fe4da1d4a916ef161df0b22e51aa9c3595b5d374f3ce9b027180f403bf4a",
+      "evaluation_attempt": "attempt-4wyzc6uq"
+    },
+    {
+      "code_sha256": "786ee80516a0ef767617dcb7c7a9745ca3e526b22fb6324d322c5a63e41a9b68",
+      "combined_score": 0.62,
+      "prompt_length": 341.0,
+      "valid": true,
+      "evaluation": "f884412eb339fee149893290a25403743e2e092cab9220924ce84f26efb31d1e",
+      "evaluation_attempt": "attempt-eoolpyx6"
+    }
+  ],
+  "manifest_sha256": "1f57bd1c1d5317b7b6547025593df4d4f3e35cc51fa37d7c0561f8149bf34312",
+  "manifest_file": "manifest.json",
+  "outer_evaluated": false,
+  "final_selection": "native"
+}

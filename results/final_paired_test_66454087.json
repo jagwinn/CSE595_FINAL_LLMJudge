@@ -1,0 +1,1817 @@
+{
+  "protocol": "One-time primary held-out paired test: original vs 20-proposal selected prompt",
+  "run": "runs/judge-ollama-66454087",
+  "split": "test",
+  "turn": 1,
+  "model": "qwen2.5:7b-instruct",
+  "baseline_prompt_sha256": "f184189af861920612cdad0479e94caca6e708740cfc2940680c0b0a396f07e0",
+  "selected_policy_sha256": "7fecccdcd87d2770968ecaa178943d8eebc41bcc8ce7efc5ff5d3179760795f9",
+  "test_data_sha256": "1762d435bf2dcebae779561789300207a42fa102041a7eb0327b38119532cd3e",
+  "n": 198,
+  "baseline_accuracy": 0.6313131313131313,
+  "evolved_accuracy": 0.6212121212121212,
+  "evolved_minus_baseline": -0.010101010101010055,
+  "bootstrap_95pct_paired_ci": [
+    -0.07575757575757576,
+    0.05555555555555555
+  ],
+  "exact_mcnemar_two_sided_p": 0.880395821280672,
+  "both_correct": 102,
+  "baseline_only_correct": 23,
+  "evolved_only_correct": 21,
+  "both_wrong": 52,
+  "baseline_labels": {
+    "B": 73,
+    "TIE": 56,
+    "A": 69
+  },
+  "evolved_labels": {
+    "B": 83,
+    "A": 104,
+    "TIE": 11
+  },
+  "paired_rows": [
+    {
+      "index": 0,
+      "question_id": 135,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 1,
+      "question_id": 144,
+      "human": "A",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 1
+    },
+    {
+      "index": 2,
+      "question_id": 90,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 3,
+      "question_id": 159,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 4,
+      "question_id": 159,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 5,
+      "question_id": 144,
+      "human": "TIE",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 6,
+      "question_id": 126,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 7,
+      "question_id": 135,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 8,
+      "question_id": 82,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 9,
+      "question_id": 97,
+      "human": "A",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "TIE",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 10,
+      "question_id": 109,
+      "human": "A",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 11,
+      "question_id": 159,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 12,
+      "question_id": 152,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 13,
+      "question_id": 111,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 14,
+      "question_id": 90,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 15,
+      "question_id": 109,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 16,
+      "question_id": 99,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 17,
+      "question_id": 142,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 0
+    },
+    {
+      "index": 18,
+      "question_id": 157,
+      "human": "B",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 19,
+      "question_id": 146,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 20,
+      "question_id": 142,
+      "human": "B",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "B",
+      "baseline_correct": 0,
+      "evolved_correct": 1
+    },
+    {
+      "index": 21,
+      "question_id": 133,
+      "human": "A",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 22,
+      "question_id": 126,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 23,
+      "question_id": 135,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 24,
+      "question_id": 97,
+      "human": "B",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 25,
+      "question_id": 90,
+      "human": "TIE",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 0
+    },
+    {
+      "index": 26,
+      "question_id": 97,
+      "human": "A",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 1
+    },
+    {
+      "index": 27,
+      "question_id": 159,
+      "human": "TIE",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 0
+    },
+    {
+      "index": 28,
+      "question_id": 143,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 29,
+      "question_id": 134,
+      "human": "A",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 30,
+      "question_id": 126,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 31,
+      "question_id": 122,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 32,
+      "question_id": 143,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 33,
+      "question_id": 97,
+      "human": "A",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "B",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 34,
+      "question_id": 109,
+      "human": "B",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 35,
+      "question_id": 109,
+      "human": "TIE",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 36,
+      "question_id": 97,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 0
+    },
+    {
+      "index": 37,
+      "question_id": 135,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 38,
+      "question_id": 159,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 39,
+      "question_id": 144,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 40,
+      "question_id": 143,
+      "human": "A",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "TIE",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 41,
+      "question_id": 152,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 42,
+      "question_id": 133,
+      "human": "A",
+      "baseline_prediction": "B",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 1
+    },
+    {
+      "index": 43,
+      "question_id": 145,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 44,
+      "question_id": 142,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 45,
+      "question_id": 125,
+      "human": "TIE",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 0
+    },
+    {
+      "index": 46,
+      "question_id": 159,
+      "human": "A",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 47,
+      "question_id": 146,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 48,
+      "question_id": 135,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 49,
+      "question_id": 159,
+      "human": "TIE",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 0
+    },
+    {
+      "index": 50,
+      "question_id": 146,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 51,
+      "question_id": 125,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 52,
+      "question_id": 122,
+      "human": "TIE",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 0
+    },
+    {
+      "index": 53,
+      "question_id": 126,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 0
+    },
+    {
+      "index": 54,
+      "question_id": 145,
+      "human": "TIE",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 55,
+      "question_id": 97,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 56,
+      "question_id": 126,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 57,
+      "question_id": 142,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 58,
+      "question_id": 146,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 59,
+      "question_id": 99,
+      "human": "A",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 60,
+      "question_id": 90,
+      "human": "B",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 61,
+      "question_id": 157,
+      "human": "B",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 62,
+      "question_id": 109,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 63,
+      "question_id": 145,
+      "human": "B",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "TIE",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 64,
+      "question_id": 157,
+      "human": "TIE",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "TIE",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 65,
+      "question_id": 142,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 66,
+      "question_id": 90,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 67,
+      "question_id": 90,
+      "human": "A",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 1
+    },
+    {
+      "index": 68,
+      "question_id": 159,
+      "human": "B",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 69,
+      "question_id": 143,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 70,
+      "question_id": 122,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 71,
+      "question_id": 146,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 72,
+      "question_id": 159,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 73,
+      "question_id": 97,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 74,
+      "question_id": 159,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 75,
+      "question_id": 143,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 76,
+      "question_id": 157,
+      "human": "A",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 77,
+      "question_id": 143,
+      "human": "B",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 78,
+      "question_id": 90,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 79,
+      "question_id": 111,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 80,
+      "question_id": 97,
+      "human": "TIE",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 0
+    },
+    {
+      "index": 81,
+      "question_id": 99,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 82,
+      "question_id": 134,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 83,
+      "question_id": 99,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 84,
+      "question_id": 145,
+      "human": "TIE",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 85,
+      "question_id": 157,
+      "human": "B",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 86,
+      "question_id": 126,
+      "human": "A",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 87,
+      "question_id": 144,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 88,
+      "question_id": 145,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 89,
+      "question_id": 99,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 90,
+      "question_id": 135,
+      "human": "TIE",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 0
+    },
+    {
+      "index": 91,
+      "question_id": 159,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 92,
+      "question_id": 146,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 93,
+      "question_id": 134,
+      "human": "B",
+      "baseline_prediction": "A",
+      "evolved_prediction": "B",
+      "baseline_correct": 0,
+      "evolved_correct": 1
+    },
+    {
+      "index": 94,
+      "question_id": 157,
+      "human": "TIE",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 95,
+      "question_id": 122,
+      "human": "TIE",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 0
+    },
+    {
+      "index": 96,
+      "question_id": 146,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 97,
+      "question_id": 90,
+      "human": "TIE",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 0
+    },
+    {
+      "index": 98,
+      "question_id": 135,
+      "human": "B",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "B",
+      "baseline_correct": 0,
+      "evolved_correct": 1
+    },
+    {
+      "index": 99,
+      "question_id": 90,
+      "human": "TIE",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 0
+    },
+    {
+      "index": 100,
+      "question_id": 82,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 101,
+      "question_id": 122,
+      "human": "A",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 1
+    },
+    {
+      "index": 102,
+      "question_id": 144,
+      "human": "A",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 1
+    },
+    {
+      "index": 103,
+      "question_id": 146,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 104,
+      "question_id": 142,
+      "human": "TIE",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 105,
+      "question_id": 134,
+      "human": "TIE",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 106,
+      "question_id": 90,
+      "human": "B",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 107,
+      "question_id": 126,
+      "human": "B",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "B",
+      "baseline_correct": 0,
+      "evolved_correct": 1
+    },
+    {
+      "index": 108,
+      "question_id": 122,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 109,
+      "question_id": 109,
+      "human": "B",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 110,
+      "question_id": 82,
+      "human": "TIE",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 0
+    },
+    {
+      "index": 111,
+      "question_id": 152,
+      "human": "B",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "B",
+      "baseline_correct": 0,
+      "evolved_correct": 1
+    },
+    {
+      "index": 112,
+      "question_id": 143,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 113,
+      "question_id": 99,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 0
+    },
+    {
+      "index": 114,
+      "question_id": 142,
+      "human": "A",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 115,
+      "question_id": 134,
+      "human": "B",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "B",
+      "baseline_correct": 0,
+      "evolved_correct": 1
+    },
+    {
+      "index": 116,
+      "question_id": 122,
+      "human": "B",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 117,
+      "question_id": 157,
+      "human": "TIE",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "TIE",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 118,
+      "question_id": 90,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 119,
+      "question_id": 133,
+      "human": "TIE",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "TIE",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 120,
+      "question_id": 99,
+      "human": "A",
+      "baseline_prediction": "B",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 1
+    },
+    {
+      "index": 121,
+      "question_id": 90,
+      "human": "B",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 122,
+      "question_id": 126,
+      "human": "TIE",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 0
+    },
+    {
+      "index": 123,
+      "question_id": 122,
+      "human": "B",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 124,
+      "question_id": 111,
+      "human": "TIE",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 125,
+      "question_id": 125,
+      "human": "TIE",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 0
+    },
+    {
+      "index": 126,
+      "question_id": 145,
+      "human": "TIE",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 127,
+      "question_id": 99,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 128,
+      "question_id": 97,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 129,
+      "question_id": 99,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 130,
+      "question_id": 142,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 131,
+      "question_id": 111,
+      "human": "A",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 132,
+      "question_id": 152,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 133,
+      "question_id": 142,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 134,
+      "question_id": 146,
+      "human": "A",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 1
+    },
+    {
+      "index": 135,
+      "question_id": 134,
+      "human": "TIE",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 136,
+      "question_id": 97,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 137,
+      "question_id": 142,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 138,
+      "question_id": 152,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 139,
+      "question_id": 111,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 140,
+      "question_id": 134,
+      "human": "A",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 141,
+      "question_id": 146,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 142,
+      "question_id": 144,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 143,
+      "question_id": 82,
+      "human": "B",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "TIE",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 144,
+      "question_id": 143,
+      "human": "A",
+      "baseline_prediction": "B",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 1
+    },
+    {
+      "index": 145,
+      "question_id": 134,
+      "human": "TIE",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "TIE",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 146,
+      "question_id": 152,
+      "human": "TIE",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 0
+    },
+    {
+      "index": 147,
+      "question_id": 133,
+      "human": "B",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 148,
+      "question_id": 111,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 0
+    },
+    {
+      "index": 149,
+      "question_id": 142,
+      "human": "A",
+      "baseline_prediction": "B",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 1
+    },
+    {
+      "index": 150,
+      "question_id": 159,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 151,
+      "question_id": 126,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 152,
+      "question_id": 122,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 153,
+      "question_id": 157,
+      "human": "A",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 1
+    },
+    {
+      "index": 154,
+      "question_id": 82,
+      "human": "A",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 155,
+      "question_id": 134,
+      "human": "TIE",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 0
+    },
+    {
+      "index": 156,
+      "question_id": 142,
+      "human": "B",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 157,
+      "question_id": 145,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 158,
+      "question_id": 134,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 0
+    },
+    {
+      "index": 159,
+      "question_id": 99,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 160,
+      "question_id": 125,
+      "human": "A",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 161,
+      "question_id": 157,
+      "human": "TIE",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 162,
+      "question_id": 125,
+      "human": "TIE",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 0
+    },
+    {
+      "index": 163,
+      "question_id": 133,
+      "human": "A",
+      "baseline_prediction": "B",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 1
+    },
+    {
+      "index": 164,
+      "question_id": 135,
+      "human": "TIE",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "TIE",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 165,
+      "question_id": 122,
+      "human": "TIE",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 0
+    },
+    {
+      "index": 166,
+      "question_id": 152,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 167,
+      "question_id": 152,
+      "human": "B",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 168,
+      "question_id": 97,
+      "human": "B",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "B",
+      "baseline_correct": 0,
+      "evolved_correct": 1
+    },
+    {
+      "index": 169,
+      "question_id": 133,
+      "human": "B",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "TIE",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 170,
+      "question_id": 111,
+      "human": "TIE",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 171,
+      "question_id": 146,
+      "human": "B",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 172,
+      "question_id": 143,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 173,
+      "question_id": 134,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 174,
+      "question_id": 145,
+      "human": "B",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 175,
+      "question_id": 159,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 176,
+      "question_id": 90,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 177,
+      "question_id": 99,
+      "human": "B",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "B",
+      "baseline_correct": 0,
+      "evolved_correct": 1
+    },
+    {
+      "index": 178,
+      "question_id": 133,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 179,
+      "question_id": 97,
+      "human": "B",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "TIE",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 180,
+      "question_id": 144,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 181,
+      "question_id": 134,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 182,
+      "question_id": 82,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 183,
+      "question_id": 97,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 184,
+      "question_id": 111,
+      "human": "TIE",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 185,
+      "question_id": 125,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 186,
+      "question_id": 90,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 187,
+      "question_id": 145,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 188,
+      "question_id": 126,
+      "human": "TIE",
+      "baseline_prediction": "A",
+      "evolved_prediction": "B",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 189,
+      "question_id": 109,
+      "human": "TIE",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 0,
+      "evolved_correct": 0
+    },
+    {
+      "index": 190,
+      "question_id": 152,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 191,
+      "question_id": 134,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 192,
+      "question_id": 145,
+      "human": "B",
+      "baseline_prediction": "TIE",
+      "evolved_prediction": "B",
+      "baseline_correct": 0,
+      "evolved_correct": 1
+    },
+    {
+      "index": 193,
+      "question_id": 152,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 194,
+      "question_id": 99,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 195,
+      "question_id": 111,
+      "human": "B",
+      "baseline_prediction": "B",
+      "evolved_prediction": "B",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 196,
+      "question_id": 144,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    },
+    {
+      "index": 197,
+      "question_id": 82,
+      "human": "A",
+      "baseline_prediction": "A",
+      "evolved_prediction": "A",
+      "baseline_correct": 1,
+      "evolved_correct": 1
+    }
+  ]
+}
