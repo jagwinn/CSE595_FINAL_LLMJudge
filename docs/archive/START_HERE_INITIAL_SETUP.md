@@ -1,5 +1,17 @@
 # CSE 595 OpenEvolve / LLM-as-a-Judge — Start Here
 
+
+
+> **Archived setup documentation**
+>
+> This document describes the initial project setup
+> and exploratory implementation. Some configurations
+> and instructions are outdated.
+>
+> For the completed experiment, methodology, and final
+> results, see the [main README](../../README.md).
+
+
 **This folder is the single project root to copy to Great Lakes.** It combines the teammate's `evolve_private-main` fork (`openevolve/`, `evolve_harness/`, and original examples/tests) with our MT-Bench judging experiment and local-GPU job scripts.
 
 **Status:** Assembled and Python-syntax checked; 4 offline unit tests pass. **Not** end-to-end tested on Great Lakes or against a live vLLM server. **Do not submit the GPU jobs before reviewing the code, verifying the instructor permits course-account use, and testing `bwrap` on an allocated compute node.**
