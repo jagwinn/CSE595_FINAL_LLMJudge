@@ -76,6 +76,104 @@ evidence of improvement from the selected instructions.
    evolutionary prompt optimization.
 
 
+## Reproducibility
+
+### Environment
+
+The experiments were conducted using Python and
+Qwen2.5-7B-Instruct, served locally through Ollama
+on the University of Michigan's Great Lakes cluster.
+
+The same underlying language model was used for
+generating candidate instructions and evaluating
+response comparisons. No commercial LLM API was
+required.
+
+To install the Python dependencies:
+
+```bash
+pip install -e .
+pip install -r requirements_project.txt
+```
+
+The experiments require access to the local Ollama
+model `qwen2.5:7b-instruct`.
+
+### Data Preparation
+
+The MT-Bench human preference dataset is processed
+using:
+
+```bash
+python prepare_data.py
+```
+
+The preprocessing script:
+- Consolidates duplicate human judgments.
+- Uses plurality voting to determine preference labels.
+- Discards comparisons with unresolved vote ties.
+- Creates question-disjoint development, validation,
+  and test splits.
+
+The primary experiment uses first-turn comparisons.
+
+### Primary Experiment
+
+The main reported evolutionary run is `66454087`.
+
+Configuration:
+- 20 evolutionary proposal steps
+- 50 development comparisons per candidate evaluation
+- 50 validation comparisons for prompt selection
+- Qwen2.5-7B-Instruct through Ollama
+- One island, population size 8
+
+The original and evolved instructions were compared
+under the same frozen judging interface.
+
+The saved artifacts are available at:
+
+- [Initial candidate](runs/seed-66454087/initial_policy.py)
+- [Selected evolved prompt](runs/judge-ollama-66454087/selected_policy.py)
+- [Selection record](runs/judge-ollama-66454087/selection.json)
+- [Run manifest](runs/judge-ollama-66454087/manifest.json)
+- [Final held-out results](results/final_paired_test_66454087.json)
+
+The run manifest contains the configuration and
+provenance information for the primary experiment.
+
+### Held-Out Evaluation
+
+The original and selected prompts were evaluated on
+the same 198 first-turn held-out comparisons.
+
+The final evaluation script is:
+
+`evaluate_primary_heldout_test.py`
+
+The script computes:
+- Agreement with human preference judgments
+- Paired accuracy difference
+- 95% paired bootstrap confidence interval
+- Exact two-sided McNemar test
+
+The saved JSON result contains the reported metrics
+and per-comparison predictions.
+
+**Note:** The held-out test was evaluated once after
+prompt selection. The saved results are provided for
+inspection; rerunning the test is not necessary to
+verify the reported findings.
+
+### Additional Experiments
+
+A supplementary 60-proposal search was also conducted
+with larger development and validation evaluation
+subsets. Because both the search budget and subset
+sizes differed from the primary run, this experiment
+was exploratory and was not used to establish the
+effect of increasing the proposal budget.
+
 
 ## Original OpenEvolve Documentation
 
