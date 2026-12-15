@@ -75,15 +75,7 @@ evidence of improvement from the selected instructions.
 4. Held-out evaluation is essential when assessing
    evolutionary prompt optimization.
 
-(* ## Framework Attribution
 
-This project builds on the open-source
-[OpenEvolve](https://github.com/algorithmicsuperintelligence/openevolve)
-framework. The LLM-as-a-Judge task adaptation,
-experimental setup, and analysis were developed
-for the CSE 595 final project.
-
- *)
 
 ## Original OpenEvolve Documentation
 
